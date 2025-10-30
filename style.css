@@ -1,0 +1,66 @@
+.body{
+    background-image: url('images/body-image.jpg');
+}
+
+.parent-box{
+    width: 600px;
+    height: 600px;
+    margin-top: 50px;
+    margin-left: 400px;
+    padding: 0px 30px;
+    background-image: url('images/color-box-image.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0 0 100px gray;
+    border-radius: 10px;
+}
+.heading-Text{
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#colorbox{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+#RGBColorCodeText{
+    font-size: 26px;
+    font-weight: bold;
+    margin: 10px 0px;
+    margin-left: 200px;
+}
+
+#generateNewColor{
+     margin-left: 200px;
+    margin-top: 18px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: rgb(4, 133, 238);
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+#generateNewColor:hover{
+    cursor: pointer;
+    background-color: blue;
+}
+
+#CC-Copy-btn{
+    margin-left: 220px;
+    margin-top: 18px;
+    padding: 5px 10px;
+    font-size: 20px;
+    background-color: rgb(5, 126, 5);
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+#CC-Copy-btn:hover{
+    cursor: pointer;
+    background-color: rgb(4, 71, 4);
+}
